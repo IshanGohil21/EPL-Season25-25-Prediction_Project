@@ -1,0 +1,381 @@
+matchweek,date,home_team,away_team
+1,2025-08-15,Liverpool,AFC Bournemouth
+1,2025-08-16,Aston Villa,Newcastle United
+1,2025-08-16,Brighton & Hove Albion,Fulham
+1,2025-08-16,Sunderland,West Ham United
+1,2025-08-16,Tottenham Hotspur,Burnley
+1,2025-08-16,Wolverhampton Wanderers,Manchester City
+1,2025-08-17,Chelsea,Crystal Palace
+1,2025-08-17,Manchester United,Arsenal
+1,2025-08-17,Nottingham Forest,Brentford
+1,2025-08-18,Leeds United,Everton
+1,2025-08-22,West Ham United,Chelsea
+1,2025-08-23,AFC Bournemouth,Wolverhampton Wanderers
+1,2025-08-23,Arsenal,Leeds United
+1,2025-08-23,Brentford,Aston Villa
+1,2025-08-23,Burnley,Sunderland
+1,2025-08-23,Manchester City,Tottenham Hotspur
+1,2025-08-24,Crystal Palace,Nottingham Forest*
+1,2025-08-24,Everton,Brighton & Hove Albion
+1,2025-08-24,Fulham,Manchester United
+1,2025-08-25,Newcastle United,Liverpool
+1,2025-08-30,Chelsea,Fulham
+1,2025-08-30,Leeds United,Newcastle United
+1,2025-08-30,Manchester United,Burnley
+1,2025-08-30,Sunderland,Brentford
+1,2025-08-30,Tottenham Hotspur,AFC Bournemouth
+1,2025-08-30,Wolverhampton Wanderers,Everton
+1,2025-08-31,Aston Villa,Crystal Palace*
+1,2025-08-31,Brighton & Hove Albion,Manchester City
+1,2025-08-31,Liverpool,Arsenal
+1,2025-08-31,Nottingham Forest,West Ham United
+1,2025-09-13,AFC Bournemouth,Brighton & Hove Albion
+1,2025-09-13,Arsenal,Nottingham Forest
+1,2025-09-13,Brentford,Chelsea
+1,2025-09-13,Crystal Palace,Sunderland
+1,2025-09-13,Everton,Aston Villa
+1,2025-09-13,Fulham,Leeds United
+1,2025-09-13,Newcastle United,Wolverhampton Wanderers
+1,2025-09-13,West Ham United,Tottenham Hotspur
+1,2025-09-14,Burnley,Liverpool
+1,2025-09-14,Manchester City,Manchester United
+1,2025-09-20,AFC Bournemouth,Newcastle United
+1,2025-09-20,Brighton & Hove Albion,Tottenham Hotspur
+1,2025-09-20,Burnley,Nottingham Forest
+1,2025-09-20,Fulham,Brentford
+1,2025-09-20,Liverpool,Everton*
+1,2025-09-20,Manchester United,Chelsea
+1,2025-09-20,West Ham United,Crystal Palace
+1,2025-09-20,Wolverhampton Wanderers,Leeds United
+1,2025-09-21,Arsenal,Manchester City
+1,2025-09-21,Sunderland,Aston Villa
+1,2025-09-27,Aston Villa,Fulham
+1,2025-09-27,Brentford,Manchester United
+1,2025-09-27,Chelsea,Brighton & Hove Albion
+1,2025-09-27,Crystal Palace,Liverpool
+1,2025-09-27,Leeds United,AFC Bournemouth
+1,2025-09-27,Manchester City,Burnley
+1,2025-09-27,Nottingham Forest,Sunderland
+1,2025-09-28,Newcastle United,Arsenal
+1,2025-09-28,Tottenham Hotspur,Wolves*
+1,2025-09-29,Everton,West Ham United
+7,2025-09-29,AFC Bournemouth,Fulham
+7,2025-10-04,Arsenal,West Ham United
+7,2025-10-04,Chelsea,Liverpool
+7,2025-10-04,Everton,Crystal Palace
+7,2025-10-04,Leeds United,Spurs*
+7,2025-10-04,Manchester United,Sunderland
+7,2025-10-05,Aston Villa,Burnley*
+7,2025-10-05,Brentford,Manchester City
+7,2025-10-05,Newcastle United,Nott'm Forest*
+7,2025-10-05,Wolverhampton Wanderers,Brighton & Hove Albion
+8,2025-10-05,Brighton & Hove Albion,Newcastle United
+8,2025-10-05,Burnley,Leeds United
+8,2025-10-05,Crystal Palace,AFC Bournemouth
+8,2025-10-05,Fulham,Arsenal
+8,2025-10-05,Manchester City,Everton
+8,2025-10-05,Nottingham Forest,Chelsea
+8,2025-10-05,Sunderland,Wolverhampton Wanderers
+8,2025-10-19,Liverpool,Manchester United
+8,2025-10-19,Tottenham Hotspur,Aston Villa
+8,2025-10-20,West Ham United,Brentford
+9,2025-10-20,Leeds United,West Ham United
+9,2025-10-25,Arsenal,Crystal Palace
+9,2025-10-25,Brentford,Liverpool*
+9,2025-10-25,Chelsea,Sunderland
+9,2025-10-25,Manchester United,Brighton & Hove Albion
+9,2025-10-25,Newcastle United,Fulham
+9,2025-10-26,AFC Bournemouth,Nottingham Forest
+9,2025-10-26,Aston Villa,Manchester City
+9,2025-10-26,Everton,Tottenham Hotspur
+9,2025-10-26,Wolverhampton Wanderers,Burnley
+10,2025-10-26,Brighton & Hove Albion,Leeds United
+10,2025-10-26,Burnley,Arsenal
+10,2025-10-26,Crystal Palace,Brentford
+10,2025-10-26,Fulham,Wolverhampton Wanderers
+10,2025-10-26,Liverpool,Aston Villa
+10,2025-10-26,Manchester City,AFC Bournemouth
+10,2025-10-26,Nottingham Forest,Manchester United
+10,2025-10-26,Sunderland,Everton
+10,2025-10-26,Tottenham Hotspur,Chelsea
+10,2025-10-26,West Ham United,Newcastle United
+11,2025-10-26,Aston Villa,AFC Bournemouth
+11,2025-10-26,Brentford,Newcastle United
+11,2025-10-26,Chelsea,Wolverhampton Wanderers
+11,2025-10-26,Crystal Palace,Brighton & Hove Albion
+11,2025-10-26,Everton,Fulham
+11,2025-10-26,Manchester City,Liverpool
+11,2025-10-26,Nottingham Forest,Leeds United
+11,2025-10-26,Sunderland,Arsenal
+11,2025-10-26,Tottenham Hotspur,Manchester United
+11,2025-10-26,West Ham United,Burnley
+12,2025-10-26,AFC Bournemouth,West Ham United
+12,2025-10-26,Arsenal,Tottenham Hotspur
+12,2025-10-26,Brighton & Hove Albion,Brentford
+12,2025-10-26,Burnley,Chelsea
+12,2025-10-26,Fulham,Sunderland
+12,2025-10-26,Leeds United,Aston Villa
+12,2025-10-26,Liverpool,Nottingham Forest
+12,2025-10-26,Manchester United,Everton
+12,2025-10-26,Newcastle United,Manchester City
+12,2025-10-26,Wolverhampton Wanderers,Crystal Palace
+13,2025-10-26,Aston Villa,Wolverhampton Wanderers
+13,2025-10-26,Brentford,Burnley
+13,2025-10-26,Chelsea,Arsenal
+13,2025-10-26,Crystal Palace,Manchester United
+13,2025-10-26,Everton,Newcastle United
+13,2025-10-26,Manchester City,Leeds United
+13,2025-10-26,Nottingham Forest,Brighton & Hove Albion
+13,2025-10-26,Sunderland,AFC Bournemouth
+13,2025-10-26,Tottenham Hotspur,Fulham
+13,2025-10-26,West Ham United,Liverpool
+14,2025-10-26,AFC Bournemouth,Everton
+14,2025-10-26,Arsenal,Brentford
+14,2025-10-26,Brighton & Hove Albion,Aston Villa
+14,2025-10-26,Burnley,Crystal Palace
+14,2025-10-26,Fulham,Manchester City
+14,2025-10-26,Leeds United,Chelsea
+14,2025-10-26,Liverpool,Sunderland
+14,2025-10-26,Manchester United,West Ham United
+14,2025-10-26,Newcastle United,Tottenham Hotspur
+14,2025-10-26,Wolverhampton Wanderers,Nottingham Forest
+15,2025-10-26,AFC Bournemouth,Chelsea
+15,2025-10-26,Aston Villa,Arsenal
+15,2025-10-26,Brighton & Hove Albion,West Ham United
+15,2025-10-26,Everton,Nottingham Forest
+15,2025-10-26,Fulham,Crystal Palace
+15,2025-10-26,Leeds United,Liverpool
+15,2025-10-26,Manchester City,Sunderland
+15,2025-10-26,Newcastle United,Burnley
+15,2025-10-26,Tottenham Hotspur,Brentford
+15,2025-10-26,Wolverhampton Wanderers,Manchester United
+16,2025-10-26,Arsenal,Wolverhampton Wanderers
+16,2025-10-26,Brentford,Leeds United
+16,2025-10-26,Burnley,Fulham
+16,2025-10-26,Chelsea,Everton
+16,2025-10-26,Crystal Palace,Manchester City
+16,2025-10-26,Liverpool,Brighton & Hove Albion
+16,2025-10-26,Manchester United,AFC Bournemouth
+16,2025-10-26,Nottingham Forest,Tottenham Hotspur
+16,2025-10-26,Sunderland,Newcastle United
+16,2025-10-26,West Ham United,Aston Villa
+17,2025-10-26,AFC Bournemouth,Burnley
+17,2025-10-26,Aston Villa,Manchester United
+17,2025-10-26,Brighton & Hove Albion,Sunderland
+17,2025-10-26,Everton,Arsenal
+17,2025-10-26,Fulham,Nottingham Forest
+17,2025-10-26,Leeds United,Crystal Palace
+17,2025-10-26,Manchester City,West Ham United
+17,2025-10-26,Newcastle United,Chelsea
+17,2025-10-26,Tottenham Hotspur,Liverpool
+17,2025-10-26,Wolverhampton Wanderers,Brentford
+18,2025-10-26,Arsenal,Brighton & Hove Albion
+18,2025-10-26,Brentford,AFC Bournemouth
+18,2025-10-26,Burnley,Everton
+18,2025-10-26,Chelsea,Aston Villa
+18,2025-10-26,Crystal Palace,Tottenham Hotspur
+18,2025-10-26,Liverpool,Wolverhampton Wanderers
+18,2025-10-26,Manchester United,Newcastle United
+18,2025-10-26,Nottingham Forest,Manchester City
+18,2025-10-26,Sunderland,Leeds United
+18,2025-10-26,West Ham United,Fulham
+19,2025-10-26,Arsenal,Aston Villa
+19,2025-10-26,Brentford,Tottenham Hotspur
+19,2025-10-26,Burnley,Newcastle United
+19,2025-10-26,Chelsea,AFC Bournemouth
+19,2025-10-26,Crystal Palace,Fulham
+19,2025-10-26,Liverpool,Leeds United
+19,2025-10-26,Manchester United,Wolverhampton Wanderers
+19,2025-10-26,Nottingham Forest,Everton
+19,2025-10-26,Sunderland,Manchester City
+19,2025-10-26,West Ham United,Brighton & Hove Albion
+20,2025-10-26,AFC Bournemouth,Arsenal
+20,2025-10-26,Aston Villa,Nottingham Forest
+20,2025-10-26,Brighton & Hove Albion,Burnley
+20,2025-10-26,Everton,Brentford
+20,2025-10-26,Fulham,Liverpool
+20,2025-10-26,Leeds United,Manchester United
+20,2025-10-26,Manchester City,Chelsea
+20,2025-10-26,Newcastle United,Crystal Palace
+20,2025-10-26,Tottenham Hotspur,Sunderland
+20,2025-10-26,Wolverhampton Wanderers,West Ham United
+21,2025-10-26,AFC Bournemouth,Tottenham Hotspur
+21,2025-10-26,Arsenal,Liverpool
+21,2025-10-26,Brentford,Sunderland
+21,2025-10-26,Burnley,Manchester United
+21,2025-10-26,Crystal Palace,Aston Villa
+21,2025-10-26,Everton,Wolverhampton Wanderers
+21,2025-10-26,Fulham,Chelsea
+21,2025-10-26,Manchester City,Brighton & Hove Albion
+21,2025-10-26,Newcastle United,Leeds United
+21,2025-10-26,West Ham United,Nottingham Forest
+22,2025-10-26,Aston Villa,Everton
+22,2025-10-26,Brighton & Hove Albion,AFC Bournemouth
+22,2025-10-26,Chelsea,Brentford
+22,2025-10-26,Leeds United,Fulham
+22,2025-10-26,Liverpool,Burnley
+22,2025-10-26,Manchester United,Manchester City
+22,2025-10-26,Nottingham Forest,Arsenal
+22,2025-10-26,Sunderland,Crystal Palace
+22,2025-10-26,Tottenham Hotspur,West Ham United
+22,2025-10-26,Wolverhampton Wanderers,Newcastle United
+23,2025-10-26,AFC Bournemouth,Liverpool
+23,2025-10-26,Arsenal,Manchester United
+23,2025-10-26,Brentford,Nottingham Forest
+23,2025-10-26,Burnley,Tottenham Hotspur
+23,2025-10-26,Crystal Palace,Chelsea
+23,2025-10-26,Everton,Leeds United
+23,2025-10-26,Fulham,Brighton & Hove Albion
+23,2025-10-26,Manchester City,Wolverhampton Wanderers
+23,2025-10-26,Newcastle United,Aston Villa
+23,2025-10-26,West Ham United,Sunderland
+24,2025-10-26,Aston Villa,Brentford
+24,2025-10-26,Brighton & Hove Albion,Everton
+24,2025-10-26,Chelsea,West Ham United
+24,2025-10-26,Leeds United,Arsenal
+24,2025-10-26,Liverpool,Newcastle United
+24,2025-10-26,Manchester United,Fulham
+24,2025-10-26,Nottingham Forest,Crystal Palace
+24,2025-10-26,Sunderland,Burnley
+24,2025-10-26,Tottenham Hotspur,Manchester City
+24,2025-10-26,Wolverhampton Wanderers,AFC Bournemouth
+25,2025-10-26,AFC Bournemouth,Aston Villa
+25,2025-10-26,Arsenal,Sunderland
+25,2025-10-26,Brighton & Hove Albion,Crystal Palace
+25,2025-10-26,Burnley,West Ham United
+25,2025-10-26,Fulham,Everton
+25,2025-10-26,Leeds United,Nottingham Forest
+25,2025-10-26,Liverpool,Manchester City
+25,2025-10-26,Manchester United,Tottenham Hotspur
+25,2025-10-26,Newcastle United,Brentford
+25,2025-10-26,Wolverhampton Wanderers,Chelsea
+26,2025-10-26,Aston Villa,Brighton & Hove Albion
+26,2025-10-26,Brentford,Arsenal
+26,2025-10-26,Chelsea,Leeds United
+26,2025-10-26,Crystal Palace,Burnley
+26,2025-10-26,Everton,AFC Bournemouth
+26,2025-10-26,Manchester City,Fulham
+26,2025-10-26,Nottingham Forest,Wolverhampton Wanderers
+26,2025-10-26,Sunderland,Liverpool
+26,2025-10-26,Tottenham Hotspur,Newcastle United
+26,2025-10-26,West Ham United,Manchester United
+27,2025-10-26,Aston Villa,Leeds United
+27,2025-10-26,Brentford,Brighton & Hove Albion
+27,2025-10-26,Chelsea,Burnley
+27,2025-10-26,Crystal Palace,Wolverhampton Wanderers
+27,2025-10-26,Everton,Manchester United
+27,2025-10-26,Manchester City,Newcastle United
+27,2025-10-26,Nottingham Forest,Liverpool
+27,2025-10-26,Sunderland,Fulham
+27,2025-10-26,Tottenham Hotspur,Arsenal
+27,2025-10-26,West Ham United,AFC Bournemouth
+28,2025-10-26,AFC Bournemouth,Sunderland
+28,2025-10-26,Arsenal,Chelsea
+28,2025-10-26,Brighton & Hove Albion,Nottingham Forest
+28,2025-10-26,Burnley,Brentford
+28,2025-10-26,Fulham,Tottenham Hotspur
+28,2025-10-26,Leeds United,Manchester City
+28,2025-10-26,Liverpool,West Ham United
+28,2025-10-26,Manchester United,Crystal Palace
+28,2025-10-26,Newcastle United,Everton
+28,2025-10-26,Wolverhampton Wanderers,Aston Villa
+29,2025-10-26,AFC Bournemouth,Brentford
+29,2025-10-26,Aston Villa,Chelsea
+29,2025-10-26,Brighton & Hove Albion,Arsenal
+29,2025-10-26,Everton,Burnley
+29,2025-10-26,Fulham,West Ham United
+29,2025-10-26,Leeds United,Sunderland
+29,2025-10-26,Manchester City,Nottingham Forest
+29,2025-10-26,Newcastle United,Manchester United
+29,2025-10-26,Tottenham Hotspur,Crystal Palace
+29,2025-10-26,Wolverhampton Wanderers,Liverpool
+30,2025-10-26,Arsenal,Everton
+30,2025-10-26,Brentford,Wolverhampton Wanderers
+30,2025-10-26,Burnley,AFC Bournemouth
+30,2025-10-26,Chelsea,Newcastle United
+30,2025-10-26,Crystal Palace,Leeds United
+30,2025-10-26,Liverpool,Tottenham Hotspur
+30,2025-10-26,Manchester United,Aston Villa
+30,2025-10-26,Nottingham Forest,Fulham
+30,2025-10-26,Sunderland,Brighton & Hove Albion
+30,2025-10-26,West Ham United,Manchester City
+31,2025-10-26,AFC Bournemouth,Manchester United
+31,2025-10-26,Aston Villa,West Ham United
+31,2025-10-26,Brighton & Hove Albion,Liverpool
+31,2025-10-26,Everton,Chelsea
+31,2025-10-26,Fulham,Burnley
+31,2025-10-26,Leeds United,Brentford
+31,2025-10-26,Manchester City,Crystal Palace
+31,2025-10-26,Newcastle United,Sunderland
+31,2025-10-26,Tottenham Hotspur,Nottingham Forest
+31,2025-10-26,Wolverhampton Wanderers,Arsenal
+32,2025-10-26,Arsenal,AFC Bournemouth
+32,2025-10-26,Brentford,Everton
+32,2025-10-26,Burnley,Brighton & Hove Albion
+32,2025-10-26,Chelsea,Manchester City
+32,2025-10-26,Crystal Palace,Newcastle United
+32,2025-10-26,Liverpool,Fulham
+32,2025-10-26,Manchester United,Leeds United
+32,2025-10-26,Nottingham Forest,Aston Villa
+32,2025-10-26,Sunderland,Tottenham Hotspur
+32,2025-10-26,West Ham United,Wolverhampton Wanderers
+33,2025-10-26,Aston Villa,Sunderland
+33,2025-10-26,Brentford,Fulham
+33,2025-10-26,Chelsea,Manchester United
+33,2025-10-26,Crystal Palace,West Ham United
+33,2025-10-26,Everton,Liverpool
+33,2025-10-26,Leeds United,Wolverhampton Wanderers
+33,2025-10-26,Manchester City,Arsenal
+33,2025-10-26,Newcastle United,AFC Bournemouth
+33,2025-10-26,Nottingham Forest,Burnley
+33,2025-10-26,Tottenham Hotspur,Brighton & Hove Albion
+34,2025-10-26,AFC Bournemouth,Leeds United
+34,2025-10-26,Arsenal,Newcastle United
+34,2025-10-26,Brighton & Hove Albion,Chelsea
+34,2025-10-26,Burnley,Manchester City
+34,2025-10-26,Fulham,Aston Villa
+34,2025-10-26,Liverpool,Crystal Palace
+34,2025-10-26,Manchester United,Brentford
+34,2025-10-26,Sunderland,Nottingham Forest
+34,2025-10-26,West Ham United,Everton
+34,2025-10-26,Wolverhampton Wanderers,Tottenham Hotspur
+35,2025-10-26,AFC Bournemouth,Crystal Palace
+35,2025-10-26,Arsenal,Fulham
+35,2025-10-26,Aston Villa,Tottenham Hotspur
+35,2025-10-26,Brentford,West Ham United
+35,2025-10-26,Chelsea,Nottingham Forest
+35,2025-10-26,Everton,Manchester City
+35,2025-10-26,Leeds United,Burnley
+35,2025-10-26,Manchester United,Liverpool
+35,2025-10-26,Newcastle United,Brighton & Hove Albion
+35,2025-10-26,Wolverhampton Wanderers,Sunderland
+36,2025-10-26,Brighton & Hove Albion,Wolverhampton Wanderers
+36,2025-10-26,Burnley,Aston Villa
+36,2025-10-26,Crystal Palace,Everton
+36,2025-10-26,Fulham,AFC Bournemouth
+36,2025-10-26,Liverpool,Chelsea
+36,2025-10-26,Manchester City,Brentford
+36,2025-10-26,Nottingham Forest,Newcastle United
+36,2025-10-26,Sunderland,Manchester United
+36,2025-10-26,Tottenham Hotspur,Leeds United
+36,2025-10-26,West Ham United,Arsenal
+37,2025-10-26,AFC Bournemouth,Manchester City
+37,2025-10-26,Arsenal,Burnley
+37,2025-10-26,Aston Villa,Liverpool
+37,2025-10-26,Brentford,Crystal Palace
+37,2025-10-26,Chelsea,Tottenham Hotspur
+37,2025-10-26,Everton,Sunderland
+37,2025-10-26,Leeds United,Brighton & Hove Albion
+37,2025-10-26,Manchester United,Nottingham Forest
+37,2025-10-26,Newcastle United,West Ham United
+37,2025-10-26,Wolverhampton Wanderers,Fulham
+38,2025-10-26,Brighton & Hove Albion,Manchester United
+38,2025-10-26,Burnley,Wolverhampton Wanderers
+38,2025-10-26,Crystal Palace,Arsenal
+38,2025-10-26,Fulham,Newcastle United
+38,2025-10-26,Liverpool,Brentford
+38,2025-10-26,Manchester City,Aston Villa
+38,2025-10-26,Nottingham Forest,AFC Bournemouth
+38,2025-10-26,Sunderland,Chelsea
+38,2025-10-26,Tottenham Hotspur,Everton
+38,2025-10-26,West Ham United,Leeds United

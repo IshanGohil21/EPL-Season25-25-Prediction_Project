@@ -1,0 +1,381 @@
+date,home_team,away_team
+15/08/2025,Liverpool,AFC Bournemouth
+16/08/2025,Aston Villa,Newcastle United
+16/08/2025,Brighton & Hove Albion,Fulham
+16/08/2025,Sunderland,West Ham United
+16/08/2025,Tottenham Hotspur,Burnley
+16/08/2025,Wolverhampton Wanderers,Manchester City
+17/08/2025,Chelsea,Crystal Palace
+17/08/2025,Nottingham Forest,Brentford
+17/08/2025,Manchester United,Arsenal
+18/08/2025,Leeds United,Everton
+22/08/2025,West Ham United,Chelsea
+23/08/2025,Manchester City,Tottenham Hotspur
+23/08/2025,AFC Bournemouth,Wolverhampton Wanderers
+23/08/2025,Brentford,Aston Villa
+23/08/2025,Burnley,Sunderland
+23/08/2025,Arsenal,Leeds United
+24/08/2025,Crystal Palace,Nottingham Forest*
+24/08/2025,Everton,Brighton & Hove Albion
+24/08/2025,Fulham,Manchester United
+25/08/2025,Newcastle United,Liverpool
+30/08/2025,Chelsea,Fulham
+30/08/2025,Manchester United,Burnley
+30/08/2025,Sunderland,Brentford
+30/08/2025,Tottenham Hotspur,AFC Bournemouth
+30/08/2025,Wolverhampton Wanderers,Everton
+30/08/2025,Leeds United,Newcastle United
+31/08/2025,Brighton & Hove Albion,Manchester City
+31/08/2025,Nottingham Forest,West Ham United
+31/08/2025,Liverpool,Arsenal
+31/08/2025,Aston Villa,Crystal Palace*
+13/09/2025,Arsenal,Nottingham Forest
+13/09/2025,AFC Bournemouth,Brighton & Hove Albion
+13/09/2025,Crystal Palace,Sunderland
+13/09/2025,Everton,Aston Villa
+13/09/2025,Fulham,Leeds United
+13/09/2025,Newcastle United,Wolverhampton Wanderers
+13/09/2025,West Ham United,Tottenham Hotspur
+13/09/2025,Brentford,Chelsea
+14/09/2025,Burnley,Liverpool
+14/09/2025,Manchester City,Manchester United
+20/09/2025,Liverpool,Everton*
+20/09/2025,AFC Bournemouth,Newcastle United
+20/09/2025,Brighton & Hove Albion,Tottenham Hotspur
+20/09/2025,Burnley,Nottingham Forest
+20/09/2025,West Ham United,Crystal Palace
+20/09/2025,Wolverhampton Wanderers,Leeds United
+20/09/2025,Manchester United,Chelsea
+20/09/2025,Fulham,Brentford
+21/09/2025,Sunderland,Aston Villa
+21/09/2025,Arsenal,Manchester City
+27/09/2025,Brentford,Manchester United
+27/09/2025,Aston Villa,Fulham
+27/09/2025,Chelsea,Brighton & Hove Albion
+27/09/2025,Crystal Palace,Liverpool
+27/09/2025,Leeds United,AFC Bournemouth
+27/09/2025,Manchester City,Burnley
+27/09/2025,Nottingham Forest,Sunderland
+28/09/2025,Tottenham Hotspur,Wolves*
+28/09/2025,Newcastle United,Arsenal
+29/09/2025,Everton,West Ham United
+03/10/2025,AFC Bournemouth,Fulham
+04/10/2025,Leeds United,Spurs*
+04/10/2025,Arsenal,West Ham United
+04/10/2025,Everton,Crystal Palace
+04/10/2025,Manchester United,Sunderland
+04/10/2025,Chelsea,Liverpool
+05/10/2025,Aston Villa,Burnley*
+05/10/2025,Newcastle United,Nott'm Forest*
+05/10/2025,Wolverhampton Wanderers,Brighton & Hove Albion
+05/10/2025,Brentford,Manchester City
+18/10/2025,Nottingham Forest,Chelsea
+18/10/2025,Brighton & Hove Albion,Newcastle United
+18/10/2025,Burnley,Leeds United
+18/10/2025,Crystal Palace,AFC Bournemouth
+18/10/2025,Manchester City,Everton
+18/10/2025,Sunderland,Wolverhampton Wanderers
+18/10/2025,Fulham,Arsenal
+19/10/2025,Tottenham Hotspur,Aston Villa
+19/10/2025,Liverpool,Manchester United
+20/10/2025,West Ham United,Brentford
+24/10/2025,Leeds United,West Ham United
+25/10/2025,Brentford,Liverpool*
+25/10/2025,Arsenal,Crystal Palace
+25/10/2025,Chelsea,Sunderland
+25/10/2025,Newcastle United,Fulham
+25/10/2025,Manchester United,Brighton & Hove Albion
+26/10/2025,AFC Bournemouth,Nottingham Forest
+26/10/2025,Aston Villa,Manchester City
+26/10/2025,Wolverhampton Wanderers,Burnley
+26/10/2025,Everton,Tottenham Hotspur
+01/11/2025,Brighton & Hove Albion,Leeds United
+01/11/2025,Burnley,Arsenal
+01/11/2025,Crystal Palace,Brentford
+01/11/2025,Fulham,Wolverhampton Wanderers
+01/11/2025,Liverpool,Aston Villa
+01/11/2025,Manchester City,AFC Bournemouth
+01/11/2025,Nottingham Forest,Manchester United
+01/11/2025,Sunderland,Everton
+01/11/2025,Tottenham Hotspur,Chelsea
+01/11/2025,West Ham United,Newcastle United
+08/11/2025,Aston Villa,AFC Bournemouth
+08/11/2025,Brentford,Newcastle United
+08/11/2025,Chelsea,Wolverhampton Wanderers
+08/11/2025,Crystal Palace,Brighton & Hove Albion
+08/11/2025,Everton,Fulham
+08/11/2025,Manchester City,Liverpool
+08/11/2025,Nottingham Forest,Leeds United
+08/11/2025,Sunderland,Arsenal
+08/11/2025,Tottenham Hotspur,Manchester United
+08/11/2025,West Ham United,Burnley
+22/11/2025,AFC Bournemouth,West Ham United
+22/11/2025,Arsenal,Tottenham Hotspur
+22/11/2025,Brighton & Hove Albion,Brentford
+22/11/2025,Burnley,Chelsea
+22/11/2025,Fulham,Sunderland
+22/11/2025,Leeds United,Aston Villa
+22/11/2025,Liverpool,Nottingham Forest
+22/11/2025,Manchester United,Everton
+22/11/2025,Newcastle United,Manchester City
+22/11/2025,Wolverhampton Wanderers,Crystal Palace
+29/11/2025,Aston Villa,Wolverhampton Wanderers
+29/11/2025,Brentford,Burnley
+29/11/2025,Chelsea,Arsenal
+29/11/2025,Crystal Palace,Manchester United
+29/11/2025,Everton,Newcastle United
+29/11/2025,Manchester City,Leeds United
+29/11/2025,Nottingham Forest,Brighton & Hove Albion
+29/11/2025,Sunderland,AFC Bournemouth
+29/11/2025,Tottenham Hotspur,Fulham
+29/11/2025,West Ham United,Liverpool
+03/12/2025,AFC Bournemouth,Everton
+03/12/2025,Arsenal,Brentford
+03/12/2025,Brighton & Hove Albion,Aston Villa
+03/12/2025,Burnley,Crystal Palace
+03/12/2025,Fulham,Manchester City
+03/12/2025,Leeds United,Chelsea
+03/12/2025,Liverpool,Sunderland
+03/12/2025,Manchester United,West Ham United
+03/12/2025,Newcastle United,Tottenham Hotspur
+03/12/2025,Wolverhampton Wanderers,Nottingham Forest
+06/12/2025,AFC Bournemouth,Chelsea
+06/12/2025,Aston Villa,Arsenal
+06/12/2025,Brighton & Hove Albion,West Ham United
+06/12/2025,Everton,Nottingham Forest
+06/12/2025,Fulham,Crystal Palace
+06/12/2025,Leeds United,Liverpool
+06/12/2025,Manchester City,Sunderland
+06/12/2025,Newcastle United,Burnley
+06/12/2025,Tottenham Hotspur,Brentford
+06/12/2025,Wolverhampton Wanderers,Manchester United
+13/12/2025,Arsenal,Wolverhampton Wanderers
+13/12/2025,Brentford,Leeds United
+13/12/2025,Burnley,Fulham
+13/12/2025,Chelsea,Everton
+13/12/2025,Crystal Palace,Manchester City
+13/12/2025,Liverpool,Brighton & Hove Albion
+13/12/2025,Manchester United,AFC Bournemouth
+13/12/2025,Nottingham Forest,Tottenham Hotspur
+13/12/2025,Sunderland,Newcastle United
+13/12/2025,West Ham United,Aston Villa
+20/12/2025,AFC Bournemouth,Burnley
+20/12/2025,Aston Villa,Manchester United
+20/12/2025,Brighton & Hove Albion,Sunderland
+20/12/2025,Everton,Arsenal
+20/12/2025,Fulham,Nottingham Forest
+20/12/2025,Leeds United,Crystal Palace
+20/12/2025,Manchester City,West Ham United
+20/12/2025,Newcastle United,Chelsea
+20/12/2025,Tottenham Hotspur,Liverpool
+20/12/2025,Wolverhampton Wanderers,Brentford
+27/12/2025,Arsenal,Brighton & Hove Albion
+27/12/2025,Brentford,AFC Bournemouth
+27/12/2025,Burnley,Everton
+27/12/2025,Chelsea,Aston Villa
+27/12/2025,Crystal Palace,Tottenham Hotspur
+27/12/2025,Liverpool,Wolverhampton Wanderers
+27/12/2025,Manchester United,Newcastle United
+27/12/2025,Nottingham Forest,Manchester City
+27/12/2025,Sunderland,Leeds United
+27/12/2025,West Ham United,Fulham
+30/12/2025,Arsenal,Aston Villa
+30/12/2025,Brentford,Tottenham Hotspur
+30/12/2025,Burnley,Newcastle United
+30/12/2025,Chelsea,AFC Bournemouth
+30/12/2025,Crystal Palace,Fulham
+30/12/2025,Liverpool,Leeds United
+30/12/2025,Manchester United,Wolverhampton Wanderers
+30/12/2025,Nottingham Forest,Everton
+30/12/2025,Sunderland,Manchester City
+30/12/2025,West Ham United,Brighton & Hove Albion
+03/01/2026,AFC Bournemouth,Arsenal
+03/01/2026,Aston Villa,Nottingham Forest
+03/01/2026,Brighton & Hove Albion,Burnley
+03/01/2026,Everton,Brentford
+03/01/2026,Fulham,Liverpool
+03/01/2026,Leeds United,Manchester United
+03/01/2026,Manchester City,Chelsea
+03/01/2026,Newcastle United,Crystal Palace
+03/01/2026,Tottenham Hotspur,Sunderland
+03/01/2026,Wolverhampton Wanderers,West Ham United
+07/01/2026,AFC Bournemouth,Tottenham Hotspur
+07/01/2026,Arsenal,Liverpool
+07/01/2026,Brentford,Sunderland
+07/01/2026,Burnley,Manchester United
+07/01/2026,Crystal Palace,Aston Villa
+07/01/2026,Everton,Wolverhampton Wanderers
+07/01/2026,Fulham,Chelsea
+07/01/2026,Manchester City,Brighton & Hove Albion
+07/01/2026,Newcastle United,Leeds United
+07/01/2026,West Ham United,Nottingham Forest
+17/01/2026,Aston Villa,Everton
+17/01/2026,Brighton & Hove Albion,AFC Bournemouth
+17/01/2026,Chelsea,Brentford
+17/01/2026,Leeds United,Fulham
+17/01/2026,Liverpool,Burnley
+17/01/2026,Manchester United,Manchester City
+17/01/2026,Nottingham Forest,Arsenal
+17/01/2026,Sunderland,Crystal Palace
+17/01/2026,Tottenham Hotspur,West Ham United
+17/01/2026,Wolverhampton Wanderers,Newcastle United
+24/01/2026,AFC Bournemouth,Liverpool
+24/01/2026,Arsenal,Manchester United
+24/01/2026,Brentford,Nottingham Forest
+24/01/2026,Burnley,Tottenham Hotspur
+24/01/2026,Crystal Palace,Chelsea
+24/01/2026,Everton,Leeds United
+24/01/2026,Fulham,Brighton & Hove Albion
+24/01/2026,Manchester City,Wolverhampton Wanderers
+24/01/2026,Newcastle United,Aston Villa
+24/01/2026,West Ham United,Sunderland
+31/01/2026,Aston Villa,Brentford
+31/01/2026,Brighton & Hove Albion,Everton
+31/01/2026,Chelsea,West Ham United
+31/01/2026,Leeds United,Arsenal
+31/01/2026,Liverpool,Newcastle United
+31/01/2026,Manchester United,Fulham
+31/01/2026,Nottingham Forest,Crystal Palace
+31/01/2026,Sunderland,Burnley
+31/01/2026,Tottenham Hotspur,Manchester City
+31/01/2026,Wolverhampton Wanderers,AFC Bournemouth
+07/02/2026,AFC Bournemouth,Aston Villa
+07/02/2026,Arsenal,Sunderland
+07/02/2026,Brighton & Hove Albion,Crystal Palace
+07/02/2026,Burnley,West Ham United
+07/02/2026,Fulham,Everton
+07/02/2026,Leeds United,Nottingham Forest
+07/02/2026,Liverpool,Manchester City
+07/02/2026,Manchester United,Tottenham Hotspur
+07/02/2026,Newcastle United,Brentford
+07/02/2026,Wolverhampton Wanderers,Chelsea
+11/02/2026,Aston Villa,Brighton & Hove Albion
+11/02/2026,Brentford,Arsenal
+11/02/2026,Chelsea,Leeds United
+11/02/2026,Crystal Palace,Burnley
+11/02/2026,Everton,AFC Bournemouth
+11/02/2026,Manchester City,Fulham
+11/02/2026,Nottingham Forest,Wolverhampton Wanderers
+11/02/2026,Sunderland,Liverpool
+11/02/2026,Tottenham Hotspur,Newcastle United
+11/02/2026,West Ham United,Manchester United
+21/02/2026,Aston Villa,Leeds United
+21/02/2026,Brentford,Brighton & Hove Albion
+21/02/2026,Chelsea,Burnley
+21/02/2026,Crystal Palace,Wolverhampton Wanderers
+21/02/2026,Everton,Manchester United
+21/02/2026,Manchester City,Newcastle United
+21/02/2026,Nottingham Forest,Liverpool
+21/02/2026,Sunderland,Fulham
+21/02/2026,Tottenham Hotspur,Arsenal
+21/02/2026,West Ham United,AFC Bournemouth
+28/02/2026,AFC Bournemouth,Sunderland
+28/02/2026,Arsenal,Chelsea
+28/02/2026,Brighton & Hove Albion,Nottingham Forest
+28/02/2026,Burnley,Brentford
+28/02/2026,Fulham,Tottenham Hotspur
+28/02/2026,Leeds United,Manchester City
+28/02/2026,Liverpool,West Ham United
+28/02/2026,Manchester United,Crystal Palace
+28/02/2026,Newcastle United,Everton
+28/02/2026,Wolverhampton Wanderers,Aston Villa
+04/03/2026,AFC Bournemouth,Brentford
+04/03/2026,Aston Villa,Chelsea
+04/03/2026,Brighton & Hove Albion,Arsenal
+04/03/2026,Everton,Burnley
+04/03/2026,Fulham,West Ham United
+04/03/2026,Leeds United,Sunderland
+04/03/2026,Manchester City,Nottingham Forest
+04/03/2026,Newcastle United,Manchester United
+04/03/2026,Tottenham Hotspur,Crystal Palace
+04/03/2026,Wolverhampton Wanderers,Liverpool
+14/03/2026,Arsenal,Everton
+14/03/2026,Brentford,Wolverhampton Wanderers
+14/03/2026,Burnley,AFC Bournemouth
+14/03/2026,Chelsea,Newcastle United
+14/03/2026,Crystal Palace,Leeds United
+14/03/2026,Liverpool,Tottenham Hotspur
+14/03/2026,Manchester United,Aston Villa
+14/03/2026,Nottingham Forest,Fulham
+14/03/2026,Sunderland,Brighton & Hove Albion
+14/03/2026,West Ham United,Manchester City
+21/03/2026,AFC Bournemouth,Manchester United
+21/03/2026,Aston Villa,West Ham United
+21/03/2026,Brighton & Hove Albion,Liverpool
+21/03/2026,Everton,Chelsea
+21/03/2026,Fulham,Burnley
+21/03/2026,Leeds United,Brentford
+21/03/2026,Manchester City,Crystal Palace
+21/03/2026,Newcastle United,Sunderland
+21/03/2026,Tottenham Hotspur,Nottingham Forest
+21/03/2026,Wolverhampton Wanderers,Arsenal
+11/04/2026,Arsenal,AFC Bournemouth
+11/04/2026,Brentford,Everton
+11/04/2026,Burnley,Brighton & Hove Albion
+11/04/2026,Chelsea,Manchester City
+11/04/2026,Crystal Palace,Newcastle United
+11/04/2026,Liverpool,Fulham
+11/04/2026,Manchester United,Leeds United
+11/04/2026,Nottingham Forest,Aston Villa
+11/04/2026,Sunderland,Tottenham Hotspur
+11/04/2026,West Ham United,Wolverhampton Wanderers
+18/04/2026,Aston Villa,Sunderland
+18/04/2026,Brentford,Fulham
+18/04/2026,Chelsea,Manchester United
+18/04/2026,Crystal Palace,West Ham United
+18/04/2026,Everton,Liverpool
+18/04/2026,Leeds United,Wolverhampton Wanderers
+18/04/2026,Manchester City,Arsenal
+18/04/2026,Newcastle United,AFC Bournemouth
+18/04/2026,Nottingham Forest,Burnley
+18/04/2026,Tottenham Hotspur,Brighton & Hove Albion
+25/04/2026,AFC Bournemouth,Leeds United
+25/04/2026,Arsenal,Newcastle United
+25/04/2026,Brighton & Hove Albion,Chelsea
+25/04/2026,Burnley,Manchester City
+25/04/2026,Fulham,Aston Villa
+25/04/2026,Liverpool,Crystal Palace
+25/04/2026,Manchester United,Brentford
+25/04/2026,Sunderland,Nottingham Forest
+25/04/2026,West Ham United,Everton
+25/04/2026,Wolverhampton Wanderers,Tottenham Hotspur
+02/05/2026,AFC Bournemouth,Crystal Palace
+02/05/2026,Arsenal,Fulham
+02/05/2026,Aston Villa,Tottenham Hotspur
+02/05/2026,Brentford,West Ham United
+02/05/2026,Chelsea,Nottingham Forest
+02/05/2026,Everton,Manchester City
+02/05/2026,Leeds United,Burnley
+02/05/2026,Manchester United,Liverpool
+02/05/2026,Newcastle United,Brighton & Hove Albion
+02/05/2026,Wolverhampton Wanderers,Sunderland
+09/05/2026,Brighton & Hove Albion,Wolverhampton Wanderers
+09/05/2026,Burnley,Aston Villa
+09/05/2026,Crystal Palace,Everton
+09/05/2026,Fulham,AFC Bournemouth
+09/05/2026,Liverpool,Chelsea
+09/05/2026,Manchester City,Brentford
+09/05/2026,Nottingham Forest,Newcastle United
+09/05/2026,Sunderland,Manchester United
+09/05/2026,Tottenham Hotspur,Leeds United
+09/05/2026,West Ham United,Arsenal
+17/05/2026,AFC Bournemouth,Manchester City
+17/05/2026,Arsenal,Burnley
+17/05/2026,Aston Villa,Liverpool
+17/05/2026,Brentford,Crystal Palace
+17/05/2026,Chelsea,Tottenham Hotspur
+17/05/2026,Everton,Sunderland
+17/05/2026,Leeds United,Brighton & Hove Albion
+17/05/2026,Manchester United,Nottingham Forest
+17/05/2026,Newcastle United,West Ham United
+17/05/2026,Wolverhampton Wanderers,Fulham
+24/05/2026,Brighton & Hove Albion,Manchester United
+24/05/2026,Burnley,Wolverhampton Wanderers
+24/05/2026,Crystal Palace,Arsenal
+24/05/2026,Fulham,Newcastle United
+24/05/2026,Liverpool,Brentford
+24/05/2026,Manchester City,Aston Villa
+24/05/2026,Nottingham Forest,AFC Bournemouth
+24/05/2026,Sunderland,Chelsea
+24/05/2026,Tottenham Hotspur,Everton
+24/05/2026,West Ham United,Leeds United
